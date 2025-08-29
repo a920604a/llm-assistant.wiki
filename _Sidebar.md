@@ -1,7 +1,7 @@
 ## 第一部分：探索與起步（Day 1~10）
 
-- [Day 1｜為什麼我要做 Arxiv Knowledge Assistant？ — 啟程前的思考](../Day1_Why_Arxiv_KA)
-- [Day 2｜畫出我的夢想系統：架構圖初探 — 系統藍圖](../Day2_Dream_System_Overview)
+- [Day 1｜為什麼我要做 Arxiv Knowledge Assistant？ — 啟程前的思考](https://github.com/a920604a/llm-assistant/wiki/Day1_Why_Arxiv_KA)
+- [Day 2｜畫出我的夢想系統：架構圖初探 — 系統藍圖](https://github.com/a920604a/llm-assistant/wiki/Day2_Dream_System_Overview)
 - **Day 3｜PDF 海洋：Arxiv 資料如何被我捕獲？ — 擷取流程**
 - **Day 4｜文字魔法：將文本變成可搜尋的向量 — Embedding 與 Qdrant**
 - **Day 5｜和 LLM 對話：設計問答的秘密武器 — RAG 流程**
