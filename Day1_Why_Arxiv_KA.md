@@ -1,4 +1,4 @@
-# Day 1｜為什麼我要做 Arxiv Knowledge Assistant？ — 啟程前的思考
+# Day 1｜為什麼我要做 Arxiv Knowledge Assistant？ — 啟程前的思考，整裝待發
 
 在這個人人都能靠 AI 寫程式、快速學習的時代，工程師反而更容易被捲入潮流之中：不追新，就有被淘汰的危險。
 
