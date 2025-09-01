@@ -1,6 +1,7 @@
-昨天，我把 PDF 變成了向量寶石，今天，我要迎來一個全新的魔法夥伴：Ollama 模型。它是我智慧問答的核心，能將知識寶石轉化為即時答案，就像魔法師手中的水晶球。
+昨天，我把 PDF 轉化為**向量寶石**，存入了我的魔法空間（Storage Layer）。今天，我迎來了一位全新的魔法夥伴：Ollama 模型。它是我的智慧問答核心，能將知識寶石轉化為即時答案，就像魔法師手中的水晶球。
 
-第一次呼叫 Ollama，心裡既期待又緊張。我設計了一個簡單的 call_ollama 函數，就像對模型伸出第一支魔杖：
+第一次呼叫 Ollama，我的心情既期待又緊張，深怕錯過FOMO。我設計了一個簡單的 call_ollama 函數，就像對模型伸出第一支魔杖：
+
 ```python
 def call_ollama(prompt: str) -> str:
     logger.info(f"呼叫 Ollama 模型 {MODEL_NAME}，prompt: {prompt}")
@@ -42,8 +43,7 @@ services:
 
 ```
 
-
-第一次測試，我使用 LangChain 封裝模型，建立 llm_context，能自動生成結構化的 Markdown 答案，還可以翻譯成指定語言：
+第一次測試，我使用 LangChain 封裝模型，建立 llm_context，讓 Ollama 能自動生成結構化的 Markdown 答案，並翻譯成指定語言。這就像我從魔法空間中取出寶石，經過魔法加工，變成可以直接閱讀的智慧晶球：
 
 ```python
 def llm_context(
@@ -95,11 +95,12 @@ if __name__ == "__main__":
     )
     print(result)
 ```
+
+
 有了這個封裝，我第一次問 Ollama：「什麼是 LangChain？」
 它不僅回答清楚，還能自動翻譯成繁體中文，像魔法師從水晶球中揭示知識寶藏的秘密。
 
-為了讓 Ollama 更精準地理解我的意圖，我又寫了一個 rewrite_query 函數，幫助模型把原始問題轉換成最適合檢索的格式：
-
+為了讓 Ollama 更精準理解我的意圖，我又設計了 `rewrite_query` 函數，幫助模型把原始問題轉換成最適合檢索的格式。這就像我先對魔法寶石施法，使其能更快速被水晶球辨識：
 
 ```python
 def rewrite_query(query: str, user_id: str) -> str:
@@ -121,4 +122,4 @@ def rewrite_query(query: str, user_id: str) -> str:
 
 ```
 
-今天，我不只是第一次呼叫模型，而是正式與 Ollama 建立連結，讓它成為知識探索的同伴。冒險的第五天，我感受到，魔法不只是程式碼，而是真正能幫助我完成任務的力量。
+今天，我不只是第一次呼叫模型，更正式與 Ollama 建立了連結，讓它成為知識探索的同伴。冒險的第五天，我感受到，魔法不只是程式碼，而是真正能幫助我從魔法空間（Storage Layer）中召喚知識寶石、完成任務的力量。
