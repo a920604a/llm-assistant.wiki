@@ -1,14 +1,5 @@
 Welcome to the llm-assistant wiki!
 
-名詞對應
-
-- 魔法空間: Storage Layer
-- 藍圖： 系統
-- 知識寶石：可搜尋的向量
-- 據點：node
-- XX:API
-- 魔法：函數
-- xx:論文
 
 比喻 / 名詞 | 對應實際系統概念或元素 | 備註 / 說明
 -- | -- | --
