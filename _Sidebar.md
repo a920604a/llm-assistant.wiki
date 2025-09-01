@@ -7,7 +7,7 @@
   - 第一次勾勒出系統模組與資料流的輪廓
 - [Day 3｜攻略第一個據點 — Paper 抓取與知識航線](https://github.com/a920604a/llm-assistant/wiki/Day3)
    - show partial code
-- [Day 4｜施展文字魔法 — PDF 分片與向量索引](https://github.com/a920604a/llm-assistant/wiki/Day4)
+- [Day 4｜雕琢寶石，建構知識地圖 — PDF 分片與向量索引](https://github.com/a920604a/llm-assistant/wiki/Day4)
 - [Day 5｜與 Ollama 模型初次見面 — 本地模型整合](https://github.com/a920604a/llm-assistant/wiki/Day5)
 - [Day 6｜和 LLM 對話：設計問答的秘密武器 — RAG 流程](https://github.com/a920604a/llm-assistant/wiki/Day6)
   - show partial code
