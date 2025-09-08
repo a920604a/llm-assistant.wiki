@@ -7,8 +7,7 @@
 這讓我萌生了一個 **大膽又危險的想法**：
 
 ```
-每天自動化抓 arXiv 論文 → 解析 PDF → 抽取想要的部分 
-→ 放入資料庫 → 產生摘要送給自己
+每天自動化抓 arXiv 論文 → 解析 PDF → 抽取想要的部分 → 放入資料庫 → 產生摘要送給自己
 ```
 
 > 但又想想 這好像 不用 30 天就完成了，所以自己手賤追加需求 
@@ -17,6 +16,7 @@
 
 想像一下，早晨 ☕，不只掌握最新研究動態，還能向 AI 發問任何疑惑。
 
+```mermaid
 flowchart LR
     A[每天抓取論文] -->|1. 解析| B[PDF]@{ shape: doc, label: "Document" }
     B -->|2. 抽取精華| C[向量資料]
@@ -37,7 +37,7 @@ flowchart LR
     style E fill:#FFE699,stroke:#333,stroke-width:2px
     style F fill:#FFB3FF,stroke:#333,stroke-width:2px
     style G fill:#D9B3FF,stroke:#333,stroke-width:2px
-
+```
     
 ---
 
