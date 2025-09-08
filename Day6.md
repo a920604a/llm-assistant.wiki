@@ -1,5 +1,37 @@
-Day 6｜和 LLM 對話：設計問答的秘密武器
+Day 6｜和 LLM 對話：設計問答的秘密武器 RAG
 
+----
+## What is RAG?
+其實 RAG（Retrieval-Augmented Generation） 的概念很簡單：
+1. 使用者輸入查詢（Query）
+2. 系統先從 資料庫或向量資料庫（local DB / vector store）抓出相關上下文（Context）
+3. 將 Query + Context 一起送給 LLM 生成答案
+4. 最後可以將結果或使用者交互紀錄儲存，用於後續分析或 fine-tune
+```python
+search_results = search(query)                   # A -> 從 DB 取得資料
+prompt = build_prompt(query, search_results)    # B -> 組成 LLM prompt
+answer = llm(prompt)                            # C -> 送到 LLM 生成答案
+
+```
+```mermaid
+flowchart LR
+    DB[(Database)]
+    Query[User Query: query]
+    SearchResults[search_results]
+    Prompt[prompt]
+    LLM[LLM Generation]
+    Response[response]
+
+    Query -->|search| DB
+    DB --> SearchResults
+    SearchResults -->|build_prompt| Prompt
+    Query -->|build_prompt| Prompt
+    Prompt -->|query| LLM
+    LLM --> Response
+
+```
+
+----
 
 昨天，我完成了 Ollama 模型的整合。今天，我要正式啟動魔法問答流程——RAG（Retrieval-Augmented Generation），這是我智慧問答的核心魔法陣。它能將先前抓到的知識寶石（向量化 PDF）轉化成即時答案，就像法師將水晶球中的碎片拼湊成完整圖像。
 
@@ -14,10 +46,11 @@ Day 6｜和 LLM 對話：設計問答的秘密武器
 整個流程像是一張魔法地圖，我用 Mermaid 畫出來：
 ```mermaid
 flowchart LR
-    Query["使用者問題 Query"] --> Retrieval["檢索相關知識碎片"]
-    Retrieval --> ReRanking["重新排序碎片"]
-    ReRanking --> BuildContext["組裝上下文"]
-    BuildContext --> LLM["呼叫 Ollama 生成答案"]
+    Query["使用者問題 Query"] --> Retrieval["Step 1: 檢索相關知識碎片"]
+    Retrieval --> ReRanking["Step 2: 重新排序碎片"]
+    ReRanking --> BuildContext["Step 3: 組裝上下文 (context)"]
+    Query --> BuildContext["Step 3: 組裝上下文 (query)"]
+    BuildContext --> LLM["Step 4: 呼叫 LLM 生成答案"]
     LLM --> Answer["輸出答案給使用者"]
 
 ```
