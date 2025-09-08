@@ -7,8 +7,11 @@
   - 第一次勾勒出系統模組與資料流的輪廓
 - [Day 3｜攻略第一個據點 — Paper 抓取與知識航線](https://github.com/a920604a/llm-assistant/wiki/Day3)
    - show overview code not detail
+   - arxiv pipeline 前身
 - [Day 4｜雕琢寶石，建構知識地圖 — PDF 分片與向量索引](https://github.com/a920604a/llm-assistant/wiki/Day4)
+   - rag pipeline 前身
 - [Day 5｜與 Ollama 模型初次見面 — 本地模型整合](https://github.com/a920604a/llm-assistant/wiki/Day5)
+   - rag pipeline 前身
 - [Day 6｜和 LLM 對話：設計問答的秘密武器 — RAG 流程](https://github.com/a920604a/llm-assistant/wiki/Day6)
   - show overview code
   - 初步介紹RAG
@@ -16,31 +19,45 @@
 - [Day 8｜容器魔法：Docker Compose 讓所有服務共舞 — 容器化](https://github.com/a920604a/llm-assistant/wiki/Day8)
   - docker-compose.storage + dev
 - [Day 9｜系統初步整合測試：前後端 api](https://github.com/a920604a/llm-assistant/wiki/Day9)
-   - 後端reponse schema
+   - 後端FastAPI apis/ schemas/
 - [Day 10｜資料的家：MinIO , Qdrant,  PostgreSQL 的故事 — 文件與資料庫](https://github.com/a920604a/llm-assistant/wiki/Day10)
-  -  初步介紹這三個工具，以及為甚麼選他們
+  - 初步介紹這三個工具，以及為甚麼選他們
   - 不涉及程式碼
+  - 探索工具
+  - postgresql schema 設計
+  - Qdrant schema 設計
 
 ## 第二部分：整合與冒險（Day 11~20）
 - [Day11｜前後端的愛情故事：API 與 Dashboard 的互動](https://github.com/a920604a/llm-assistant/wiki/Day11)
-   - React 前端 
+   - React 前端 with token
    - Firebase 申請
-   - FastAPI apis/ schemas/
+   - backend oauth + limiter
+   - 探索工具
+   - 介紹apiGateway service 
 - [Day12｜界接資料層](https://github.com/a920604a/llm-assistant/wiki/Day12)
   - MinIO, PostgreSQL, Qdrant 程式碼
+  - MinIO: create, read, upload
+  - PostgreSQL: create, read, upload
+  - Qdrant : index, search
+  - 介面 `http://localhost:9001/login` `http://localhost:6333/dashboard` 
 - [Day13｜組裝成 arxiv ingestion pipeline](https://github.com/a920604a/llm-assistant/wiki/Day13)
-  - Arxiv ingestion pipeline
-  - 介紹 prefect : flow + task
-  - 離峰時間 每日觸發
+  - [Arxiv ingestion pipeline](https://github.com/a920604a/llm-assistant/blob/main/docs/arxiv_ingestion.md)
+  - 組合流程
+  - 介紹arxiv service 
 - [Day14｜RAG 的全流程：從檢索到答案的魔法](https://github.com/a920604a/llm-assistant/wiki/Day14)
-  - 完整的 RAG pipeline
+  - [完整的 RAG pipeline](https://github.com/a920604a/llm-assistant/blob/main/docs/rag_chat.md)
+  - 組合流程
+  - 介紹 noteserver service 
 - [Day15｜任務小精靈：Celery Worker 如何幫我跑任務 — 任務排程](https://github.com/a920604a/llm-assistant/wiki/Day15)
-  - 完整的 Email Subscription pipeline
-  - Google App 密碼頁面 
-  - 離峰時間 每日觸發
+  - [完整的 Email Subscription pipeline](https://github.com/a920604a/llm-assistant/blob/main/docs/subscription.md)
+  - https://github.com/a920604a/llm-assistant/blob/main/docs/Task_queue.md
+  - 組合流程
 - [Day16｜每日知識快遞：訂閱服務上線](https://github.com/a920604a/llm-assistant/wiki/Day16)
   - 使用 Celery 解偶
+  - Google App 密碼頁面 
+  - 離峰時間 每日觸發
   - Beat scheduler
+  - 介紹 email service 
 - [Day17｜守護任務精靈：Prefect 與 Celery 的觀察日記](https://github.com/a920604a/llm-assistant/wiki/Day17)
   - Flower
   - Introduction : Celery =  Broker + Worker + Beat
@@ -49,19 +66,24 @@
 - [Day20｜數字的魔法：Dashboard 資料視覺化](https://github.com/a920604a/llm-assistant/wiki/Day20)
 - [Day21｜意外狀況：錯誤處理與異常情境測試](https://github.com/a920604a/llm-assistant/wiki/Day21)
 - [Day22｜自動化： Makefile](https://github.com/a920604a/llm-assistant/wiki/Day22)
+  - 介紹makefile
 
 ## 第三部分：監控與精進（Day 23~30）
 - [Day23｜事件追蹤日記：Langfuse 觀察記錄](https://github.com/a920604a/llm-assistant/wiki/Day23)
   - trace LLM api 
 - [Day24｜心臟跳動：Prometheus 收集系統生命跡象](https://github.com/a920604a/llm-assistant/wiki/Day24)
   - trace api call
+  - Prometheus config
 - [Day25｜Redis 監控：Celery 任務精靈在做什麼](https://github.com/a920604a/llm-assistant/wiki/Day25)
 - [Day26｜主機與容器的呼吸：Node Exporter 與 cAdvisor](https://github.com/a920604a/llm-assistant/wiki/Day26)
 - [Day27｜外部世界的眼睛：Blackbox Exporter 健康檢查](https://github.com/a920604a/llm-assistant/wiki/Day27)
 - [Day28｜畫出生命線：Grafana Dashboard 設計](https://github.com/a920604a/llm-assistant/wiki/Day28)
   - 視覺化前面 Observation 的資料
-- [Day29｜Nginx 反向代理?安全?](https://github.com/a920604a/llm-assistant/wiki/Day29)
+  - https://github.com/a920604a/llm-assistant/blob/main/docs/Observability_Monitoring.md
+- [Day29｜rule + alertmanger](https://github.com/a920604a/llm-assistant/wiki/Day29)
 - [Day30｜旅程回顧：專案心得與下一步](https://github.com/a920604a/llm-assistant/wiki/Day30)
+  - 附上github repo
+  - 說明可以實現 一些功能 , health, nginx, 
 
 
 # 備案
