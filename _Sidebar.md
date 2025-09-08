@@ -6,18 +6,20 @@
   - API Layer
   - 第一次勾勒出系統模組與資料流的輪廓
 - [Day 3｜攻略第一個據點 — Paper 抓取與知識航線](https://github.com/a920604a/llm-assistant/wiki/Day3)
-   - show partial code
+   - show overview code not detail
 - [Day 4｜雕琢寶石，建構知識地圖 — PDF 分片與向量索引](https://github.com/a920604a/llm-assistant/wiki/Day4)
 - [Day 5｜與 Ollama 模型初次見面 — 本地模型整合](https://github.com/a920604a/llm-assistant/wiki/Day5)
 - [Day 6｜和 LLM 對話：設計問答的秘密武器 — RAG 流程](https://github.com/a920604a/llm-assistant/wiki/Day6)
-  - show partial code
+  - show overview code
+  - 初步介紹RAG
 - [Day 7｜打造前端大廳：React Dashboard 上線 — 使用者互動](https://github.com/a920604a/llm-assistant/wiki/Day7)
 - [Day 8｜容器魔法：Docker Compose 讓所有服務共舞 — 容器化](https://github.com/a920604a/llm-assistant/wiki/Day8)
   - docker-compose.storage + dev
 - [Day 9｜系統初步整合測試：前後端 api](https://github.com/a920604a/llm-assistant/wiki/Day9)
-   - 後端repoonse schema
+   - 後端reponse schema
 - [Day 10｜資料的家：MinIO , Qdrant,  PostgreSQL 的故事 — 文件與資料庫](https://github.com/a920604a/llm-assistant/wiki/Day10)
-
+  -  初步介紹這三個工具，以及為甚麼選他們
+  - 不涉及程式碼
 
 ## 第二部分：整合與冒險（Day 11~20）
 - [Day11｜前後端的愛情故事：API 與 Dashboard 的互動](https://github.com/a920604a/llm-assistant/wiki/Day11)
@@ -25,16 +27,19 @@
    - Firebase 申請
    - FastAPI apis/ schemas/
 - [Day12｜界接資料層](https://github.com/a920604a/llm-assistant/wiki/Day12)
-  - MinIO, PostgreSQL, Qdrant
+  - MinIO, PostgreSQL, Qdrant 程式碼
 - [Day13｜組裝成 arxiv ingestion pipeline](https://github.com/a920604a/llm-assistant/wiki/Day13)
-  - prefect : flow + task
   - Arxiv ingestion pipeline
+  - 介紹 prefect : flow + task
+  - 離峰時間 每日觸發
 - [Day14｜RAG 的全流程：從檢索到答案的魔法](https://github.com/a920604a/llm-assistant/wiki/Day14)
-  - RAG pipeline
+  - 完整的 RAG pipeline
 - [Day15｜任務小精靈：Celery Worker 如何幫我跑任務 — 任務排程](https://github.com/a920604a/llm-assistant/wiki/Day15)
-  - Email Subscription pipeline
+  - 完整的 Email Subscription pipeline
   - Google App 密碼頁面 
+  - 離峰時間 每日觸發
 - [Day16｜每日知識快遞：訂閱服務上線](https://github.com/a920604a/llm-assistant/wiki/Day16)
+  - 使用 Celery 解偶
   - Beat scheduler
 - [Day17｜守護任務精靈：Prefect 與 Celery 的觀察日記](https://github.com/a920604a/llm-assistant/wiki/Day17)
   - Flower
