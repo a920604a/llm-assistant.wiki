@@ -20,6 +20,7 @@
   - docker-compose.storage + dev
 - [Day 9｜系統初步整合測試：前後端 api](https://github.com/a920604a/llm-assistant/wiki/Day9)
    - 後端FastAPI apis/ schemas/
+   - 介紹 localhost:8000/docs 
 - [Day 10｜資料的家：MinIO , Qdrant,  PostgreSQL 的故事 — 文件與資料庫](https://github.com/a920604a/llm-assistant/wiki/Day10)
   - 初步介紹這三個工具，以及為甚麼選他們
   - 不涉及程式碼
@@ -44,6 +45,7 @@
   - [Arxiv ingestion pipeline](https://github.com/a920604a/llm-assistant/blob/main/docs/arxiv_ingestion.md)
   - 組合流程
   - 介紹arxiv service 
+  - 參考 https://jamwithai.substack.com/p/bringing-your-rag-system-to-life
 - [Day14｜RAG 的全流程：從檢索到答案的魔法](https://github.com/a920604a/llm-assistant/wiki/Day14)
   - [完整的 RAG pipeline](https://github.com/a920604a/llm-assistant/blob/main/docs/rag_chat.md)
   - 組合流程
